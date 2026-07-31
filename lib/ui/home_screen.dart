@@ -51,6 +51,7 @@ class HomeScreen extends StatelessWidget {
               SizedBox(height: 16.0),
               const Text('Split:'),
               Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
                   IconButton(
                     onPressed: () {
